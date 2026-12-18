@@ -1,73 +1,66 @@
-# Don Bigote Barbers
+# Don Bigote Male Grooming
 
-The website for Don Bigote Barbers: a fast, single-page static site with no framework, no build step and no dependencies. Open it in a browser or put the folder on any static host.
+Website for Don Bigote Male Grooming, a London barbershop with three branches: Fulham, Putney and East London (Mile End Road). It is a single static page with no framework or build step.
+
+## Where the content comes from
+
+Everything on the page comes from the shop's own public listings and photos. Nothing is invented. Sources were checked on 18 December 2026.
+
+| Content | Source |
+| --- | --- |
+| Logo | The shop's Booksy logo, traced to SVG (`assets/img/logo.svg` and the `#wordmark` symbol in `index.html`) |
+| Colours | Logo gold `#c8a875` on black, cream `#f5f0ea` from the shop's social graphics |
+| Type | Josefin Sans (closest open-licence match to the logo lettering) and Poppins (used in the shop's social graphics) |
+| Addresses, opening hours, prices, durations, barbers | The three Booksy pages: [Fulham](https://booksy.com/en-gb/93107_don-bigote-fulham_barber_311817_london), [Putney](https://booksy.com/en-gb/131730_don-bigote-putney_barber_311817_london), [East London](https://booksy.com/en-gb/154966_don-bigote-east-london-barbers_barber_311817_london) |
+| Christmas and New Year hours | The shop's 2026 festive hours graphic, posted on all three Booksy pages |
+| Photos | Shop, portfolio and staff photos from the same Booksy pages |
+| Footballers | The shop's own Booksy portfolio captions (Valverde, Laporte, Morata, Fabián Ruiz, Anselmino) |
+| Review quotes and ratings | Verified client reviews on Booksy |
+| Instagram, Facebook | Linked from the Booksy pages (`@donbigoteuk`) |
+
+## To confirm with the shop before launch
+
+- **Phone number.** None is shown. Booksy lists no phone, and other directories give three different numbers. Add one only if the shop confirms it.
+- **Photos and footballer names.** They come from the shop's public Booksy pages. Get the shop's OK, and ideally the original high-resolution files.
+- **Facebook page.** The link (`facebook.com/donbigoteuk`) comes from the shop's own posts. Check that it's the page they want to promote.
+
+## Keeping it up to date
+
+All content lives in `index.html`.
+
+- **Prices.** Each shop has its own list in the Prices section. Every "Book" link opens that exact service on Booksy (`?do=open-widget&variantId=…`). If a service changes on Booksy, update its `variantId` too. You can find it in the Booksy page's structured data.
+- **Barbers.** Edit the "Meet the barbers" lists. Photos are 360×360 WebP files in `assets/img/barbers/`.
+- **Opening hours.** The JSON block `#hours-data` in the `<head>` drives the live "Open now" status on each shop card. `weekly` uses 0 for Sunday to 6 for Saturday. `exceptions` holds dated changes such as bank holidays. Also update the visible hours in the shop cards, the footer and the JSON-LD.
+- **Christmas notice.** The top bar and the "Christmas & New Year hours" panel show until the `noticeUntil` date (4 January 2027), then hide automatically. Reuse them for next year's dates, or for any other closure.
+- **Ratings.** Review counts are rounded down ("640+") so they stay true as more reviews come in.
+
+## Deploying
+
+`.github/workflows/pages.yml` publishes the repository to GitHub Pages on every push to `main`. In **Settings → Pages**, set the source to **GitHub Actions**. The site will be at `https://alexwilder-dev.github.io/don-bigote/`. All paths are relative, so it works from that sub-folder.
+
+If you add a custom domain, update the domain in the `<head>` of `index.html` (canonical, Open Graph and JSON-LD), and in `robots.txt` and `sitemap.xml`.
 
 ## Preview locally
 
 ```sh
 python3 -m http.server 8000
-# then open http://localhost:8000
+# open http://localhost:8000
 ```
-
-## Before launch: replace the sample details
-
-The business details below are **sample content** and must be replaced with the real ones. Each sample block in `index.html` is marked with a `SAMPLE` comment.
-
-| What | Where |
-| --- | --- |
-| Address (`18 High Street, Anytown AB1 2CD`) | `index.html`: Find us section, footer, JSON-LD, "Get directions" link |
-| Phone (`020 7946 0321`, an Ofcom drama number) | `index.html`: every `tel:` link, JSON-LD, mobile booking bar |
-| Opening hours | `index.html`: the `data-hours` list in Find us (this drives the live status), the footer summary, JSON-LD |
-| Prices, services and times | `index.html`: Services & prices section |
-| Booking link (`https://booking.example.com/don-bigote`) | `index.html`: "Book online" button in the booking band |
-| Instagram (`@donbigotebarbers`) | `index.html`: Find us, footer, JSON-LD `sameAs` |
-| Domain (`https://donbigote.example`) | `index.html` head (canonical, Open Graph, JSON-LD), `robots.txt`, `sitemap.xml` |
-| Shop policies | FAQ answers (walk-ins, 24-hour cancellation, payment methods, kids' cuts), "last walk-in 30 minutes before closing", "fresh blade for every shave" |
-
-Prices are in pounds and the live status uses the `Europe/London` time zone (`data-tz` on the hours list). Change both if the shop is elsewhere.
-
-## How the opening hours work
-
-The hours list in the Find us section is the single source for the live features:
-
-```html
-<li data-day="2" data-open="09:00" data-close="19:00"><span>Tuesday</span><span>9am – 7pm</span></li>
-```
-
-`data-day` is 0 for Sunday to 6 for Saturday, and times use 24-hour format. A day without `data-open` is closed. From this list, `assets/js/main.js`:
-
-- highlights today's row,
-- shows "Open now until 7pm" or "Closed now, opens tomorrow at 9am" in the hero and above the hours list,
-- flips the sign on the illustrated shop door between *Abierto* and *Cerrado*.
-
-It does this in the shop's own time zone, so visitors abroad see the right answer. Without JavaScript the hours list still shows in full and the status line stays hidden.
 
 ## Structure
 
 ```
-index.html              The page, including the inline shopfront illustration
-404.html                Not-found page (uses root-relative paths: serve the site from the domain root)
-assets/css/styles.css   All styles
-assets/js/main.js       Menu, header, live opening status, mobile booking bar
-assets/fonts/           Fraunces and Archivo, subset to Latin and Spanish characters (SIL Open Font License)
-assets/img/og-image.jpg Link-preview image, 1200×630
+index.html                 The page
+404.html                   Not-found page (self-contained)
+assets/css/styles.css      Styles
+assets/js/main.js          Menu, live opening status, Christmas notice, price tabs, mobile booking bar
+assets/fonts/              Josefin Sans and Poppins (SIL Open Font License)
+assets/img/                Logo, photos (WebP) and the link-preview image
 favicon.ico, icon.svg, apple-touch-icon.png, icon-*.png, site.webmanifest
-robots.txt, sitemap.xml
-_headers                Caching and security headers for Netlify or Cloudflare Pages
+robots.txt, sitemap.xml, .nojekyll
+.github/workflows/pages.yml
 ```
 
-## Deploy
+## Checks
 
-Any static host works. The simplest options:
-
-- **Netlify or Cloudflare Pages**: connect this repository with no build command and the publish directory set to the repository root. `_headers` is picked up automatically.
-- **GitHub Pages**: Settings → Pages → deploy from the `main` branch, root folder. Add the custom domain there.
-
-After the domain is live, update the sample domain (see the table above) so link previews and search results point at it.
-
-## Design notes
-
-- **Palette**: azulejo cobalt (`#1b3591`, `#2448c4`), barber-pole red (`#d42a2f`), night navy (`#08113a`), warm lamplight (`#ffcf7a`) and off-white paper (`#f6f5f0`). Tokens are at the top of `styles.css`.
-- **Type**: Fraunces for headings, prices and signage; Archivo for body text.
-- **Illustrations** are hand-built inline SVG: the shopfront (its pole spins and its hanging sign sways; both stop for visitors who prefer reduced motion), the moustache diagram, the step icons and the tiled street plaque.
-- **Quality checks**: no axe-core violations (WCAG 2.2 AA), valid HTML, Lighthouse 100 for accessibility, best practices and SEO, and 97–100 for performance. Works from 320px phones to wide desktops.
+The page has no axe-core accessibility violations (WCAG 2.2 AA) and valid HTML. Lighthouse scores 100 for accessibility, best practices and SEO, with performance 99 on mobile and 100 on desktop. It was tested from 320px phones to wide desktops.

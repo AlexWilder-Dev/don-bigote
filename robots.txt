@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://donbigote.example/sitemap.xml
+Sitemap: https://alexwilder-dev.github.io/don-bigote/sitemap.xml
