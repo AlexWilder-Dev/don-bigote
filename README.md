@@ -18,7 +18,7 @@ Taken from the shops themselves, not from a template:
 
 1. **Hero**: "Prepare to have the haircut of your life" (the shop's own line), a barber at work under the Darwin and Valverde shirts in Putney, and booking straight into each shop.
 2. **Ticker**: fades, tapers, crops, shape-ups, beards, baldies, kids' cuts.
-3. **Three shops**: address, a live "open until 8pm" line, the barbers on shift there, booking and directions. On desktop the shop's photo follows the pointer along its row.
+3. **Three shops**: address, a live "open until 8pm" line, the barbers on shift there, booking and directions.
 4. **Christmas and New Year hours**: removes itself after 3 January 2027.
 5. **The crew**: all nine barbers, by shop.
 6. **The room**: the wall of shirts. "Not just a barbershop but a complete vibe."
@@ -42,6 +42,10 @@ python3 tools/check_site.py      # every link and image exists, alt text, titles
 - **Christmas notice**: the bar at the top and the black panel under the shops have `data-until="2027-01-03"` and remove themselves after that date.
 - **Prices**: the three lists under `#prices` in `index.html`. Each row links to Booksy with that service's `variantId`.
 - **Barbers**: the crew section and the faces in each shop row. Photos are 240×240 WebP files in `assets/img/barbers/`.
+
+## Visit ping
+
+Like the other demo sites, the page posts to `https://ntfy.sh/YOUR-NTFY-TOPIC` the first time it's opened in a browser session, so you know when someone has looked. Replace `YOUR-NTFY-TOPIC` (near the bottom of `index.html`) with your own topic. Add `?v=name` to the link you send to see who opened it. Open the site once with `#me` on the end to stop it pinging for your own visits. Remove the snippet before the site goes live for the shop.
 
 ## Deploying
 

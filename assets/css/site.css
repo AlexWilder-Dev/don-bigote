@@ -133,7 +133,8 @@ ul { list-style: none; }
 /* Shops: one row each, the photo follows the pointer */
 .shop-list { border-top: 1px solid var(--ink); }
 .shop { display: grid; grid-template-columns: 92px minmax(0, 27%) minmax(0, 26%) minmax(0, 17%) minmax(0, 1fr); align-items: center; gap: clamp(16px, 2vw, 32px); padding: 20px 0; border-bottom: 1px solid var(--ink); }
-.shop .thumb { width: 92px; aspect-ratio: 4 / 5; object-fit: cover; }
+.shop .thumb { width: 92px; aspect-ratio: 4 / 5; object-fit: cover; transition: filter 0.3s; }
+.shop:hover .thumb { filter: contrast(1.06) saturate(1.1); }
 .shop h3 { font: 900 clamp(40px, 4.6vw, 76px)/0.85 var(--cond); text-transform: uppercase; white-space: nowrap; transition: color 0.25s, transform 0.4s var(--ease); }
 .shop:hover h3 { color: var(--red); transform: translateX(6px); }
 .addr { font-size: 15px; line-height: 1.45; }
@@ -146,10 +147,6 @@ ul { list-style: none; }
 .faces img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; border: 2px solid var(--concrete); }
 .faces span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .links { display: flex; align-items: center; justify-content: flex-end; gap: 18px; font-size: 14px; }
-.preview { position: fixed; left: 0; top: 0; z-index: 25; width: 250px; aspect-ratio: 4 / 5; pointer-events: none; opacity: 0; transition: opacity 0.25s; }
-.preview img { width: 100%; height: 100%; object-fit: cover; }
-.preview.on { opacity: 1; }
-@media (hover: none), (max-width: 1100px) { .preview { display: none; } }
 @media (max-width: 1100px) {
   .shop { grid-template-columns: 92px minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "t n n" "t a s" "l l l"; row-gap: 14px; }
   .shop .thumb { grid-area: t; align-self: start; width: 100%; }

@@ -14,6 +14,7 @@
 <meta property="og:image" content="https://alexwilder-dev.github.io/don-bigote/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Don Bigote logo and “The haircut of your life”, beside two chairs in black Don Bigote capes in the Putney shop.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#dcd9d4">
 <link rel="icon" href="favicon.ico" sizes="32x32">
@@ -91,7 +92,7 @@
       <p class="mono">Mon–Fri 10–8 · Sat 9–6 · Sun closed</p>
     </header>
     <ul class="shop-list">
-      <li class="shop" data-preview="assets/img/shops/fulham-640.webp">
+      <li class="shop">
         <img class="thumb" src="assets/img/shops/fulham-640.webp" width="640" height="800" alt="Inside the Fulham shop: chrome barber chairs, back-lit mirrors and black Don Bigote letters on a concrete wall" loading="lazy">
         <h3>Fulham</h3>
         <p class="addr">66 Fulham High Street, SW6 3LQ<span>Near Putney Bridge station</span></p>
@@ -105,7 +106,7 @@
         </div>
         <p class="links"><a class="pole" href="https://booksy.com/en-gb/93107_don-bigote-fulham_barber_311817_london">Book<span class="sr"> Fulham</span></a><a class="ul" href="https://www.google.com/maps/dir/?api=1&amp;destination=Don%20Bigote%2C%2066%20Fulham%20High%20Street%2C%20London%20SW6%203LQ">Directions</a></p>
       </li>
-      <li class="shop" data-preview="assets/img/shops/putney-900.webp">
+      <li class="shop">
         <img class="thumb" src="assets/img/shops/putney-640.webp" width="640" height="800" alt="The Putney shopfront under the brick railway arches, with gold Don Bigote lettering and a black-and-white barber pole" loading="lazy">
         <h3>Putney</h3>
         <p class="addr">Unit 165a, Putney High Street, SW15 1RT<span>Next to Putney station</span></p>
@@ -119,7 +120,7 @@
         </div>
         <p class="links"><a class="pole" href="https://booksy.com/en-gb/131730_don-bigote-putney_barber_311817_london">Book<span class="sr"> Putney</span></a><a class="ul" href="https://www.google.com/maps/dir/?api=1&amp;destination=Don%20Bigote%2C%20165a%20Putney%20High%20Street%2C%20London%20SW15%201RT">Directions</a></p>
       </li>
-      <li class="shop" data-preview="assets/img/shops/east-london-651.webp">
+      <li class="shop">
         <img class="thumb" src="assets/img/shops/east-london-651.webp" width="651" height="814" alt="The East London shopfront on Mile End Road: a black fascia with lit Don Bigote lettering and red-and-white barber poles" loading="lazy">
         <h3>East London</h3>
         <p class="addr">160 Mile End Road, E1 4LJ<span>Stepney</span></p>
@@ -134,7 +135,6 @@
         <p class="links"><a class="pole" href="https://booksy.com/en-gb/154966_don-bigote-east-london-barbers_barber_311817_london">Book<span class="sr"> East London</span></a><a class="ul" href="https://www.google.com/maps/dir/?api=1&amp;destination=Don%20Bigote%2C%20160%20Mile%20End%20Road%2C%20London%20E1%204LJ">Directions</a></p>
       </li>
     </ul>
-    <div class="preview" aria-hidden="true"><img src="assets/img/shops/fulham-640.webp" width="640" height="800" alt="" loading="lazy"></div>
 
     <div class="xmas" id="christmas" data-until="2027-01-03">
       <h3 id="xmas-title" class="mono">Christmas and New Year, all three shops</h3>
@@ -302,5 +302,18 @@
 </footer>
 
 <script src="assets/js/site.js" defer></script>
+<script>
+(() => {
+  try {
+    if (location.hash === '#me') localStorage.setItem('me', '1');
+    if (localStorage.getItem('me') || sessionStorage.getItem('pinged')) return;
+    sessionStorage.setItem('pinged', '1');
+  } catch (e) {}
+  const v = new URLSearchParams(location.search).get('v') || 'untagged';
+  fetch('https://ntfy.sh/YOUR-NTFY-TOPIC', {
+    method: 'POST', body: `${v} opened ${location.pathname}`, keepalive: true
+  }).catch(() => {});
+})();
+</script>
 </body>
 </html>

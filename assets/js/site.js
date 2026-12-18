@@ -74,28 +74,6 @@
     items.forEach((el) => io.observe(el));
   }
 
-  // ---------- Shop rows: the shop's photo follows the pointer ----------
-  const preview = document.querySelector(".preview");
-  if (preview && matchMedia("(hover: hover) and (pointer: fine)").matches && !reduce) {
-    const img = preview.querySelector("img");
-    let x = 0, y = 0, px = 0, py = 0, raf = 0, on = false;
-    const loop = () => {
-      px += (x - px) * 0.16; py += (y - py) * 0.16;
-      preview.style.transform = `translate3d(${px + 28}px, ${py - 160}px, 0) rotate(${Math.max(-6, Math.min(6, (x - px) * 0.05))}deg)`;
-      raf = on || Math.abs(x - px) > 0.5 ? requestAnimationFrame(loop) : 0;
-    };
-    for (const row of document.querySelectorAll(".shop[data-preview]")) {
-      row.addEventListener("pointerenter", (e) => {
-        if (!img.src.endsWith(row.dataset.preview)) img.src = row.dataset.preview;
-        if (!on) { px = x = e.clientX; py = y = e.clientY; }
-        on = true; preview.classList.add("on");
-        if (!raf) raf = requestAnimationFrame(loop);
-      });
-      row.addEventListener("pointerleave", () => { on = false; preview.classList.remove("on"); });
-    }
-    window.addEventListener("pointermove", (e) => { x = e.clientX; y = e.clientY; }, { passive: true });
-  }
-
   // ---------- Price tabs (all three lists show without JavaScript) ----------
   const tabs = document.querySelector("[data-tabs]");
   if (tabs) {
