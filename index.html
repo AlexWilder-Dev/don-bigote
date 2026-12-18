@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Don Bigote Barbers | Cuts, fades, beards &amp; hot-towel shaves</title>
+  <meta name="description" content="Don Bigote is a neighbourhood barbería for classic cuts, skin fades, beard trims and straight-razor hot-towel shaves. Book a chair online or walk in.">
+  <meta name="theme-color" content="#0e1c55">
+
+  <!-- SAMPLE DOMAIN: replace https://donbigote.example with the live domain (see README) -->
+  <link rel="canonical" href="https://donbigote.example/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Don Bigote Barbers">
+  <meta property="og:title" content="Don Bigote Barbers">
+  <meta property="og:description" content="Sharp cuts, hot towels and a proper shave. Book a chair online or walk in.">
+  <meta property="og:url" content="https://donbigote.example/">
+  <meta property="og:image" content="https://donbigote.example/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Illustration of the Don Bigote barbershop at night, with a striped awning and a barber pole.">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/fraunces-roman.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+
+  <!-- SAMPLE BUSINESS DETAILS: keep in step with the visible address, phone and hours below -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Don Bigote Barbers",
+    "description": "Neighbourhood barbershop for haircuts, skin fades, beard trims and hot-towel shaves.",
+    "url": "https://donbigote.example/",
+    "image": "https://donbigote.example/assets/img/og-image.jpg",
+    "logo": "https://donbigote.example/icon-512.png",
+    "telephone": "+44 20 7946 0321",
+    "priceRange": "££",
+    "currenciesAccepted": "GBP",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "18 High Street",
+      "addressLocality": "Anytown",
+      "postalCode": "AB1 2CD",
+      "addressCountry": "GB"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Friday"], "opens": "09:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "09:00", "closes": "20:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:30", "closes": "17:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "15:00" }
+    ],
+    "sameAs": ["https://www.instagram.com/donbigotebarbers/"]
+  }
+  </script>
+</head>
+<body>
+  <!-- Icon sprite -->
+  <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="i-stache" viewBox="12 0 176 54">
+      <path d="M100 25C110 15 132 14 148 22C160 28 170 30 178 24C184 19 186 12 183 7C180 2 172 2 171 7C170 11 174 13 176 11C178 15 176 22 172 27C164 38 152 50 132 51C116 52 106 46 100 40C94 46 84 52 68 51C48 50 36 38 28 27C24 22 22 15 24 11C26 13 30 11 29 7C28 2 20 2 17 7C14 12 16 19 22 24C30 30 40 28 52 22C68 14 90 15 100 25Z"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5s-7-6.3-7-12A7 7 0 0 1 19 9.5c0 5.7-7 12-7 12Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.6" fill="currentColor"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.7 3.5h2.7l1.5 4.1-2.1 1.4a11.5 11.5 0 0 0 6.2 6.2l1.4-2.1 4.1 1.5v2.7a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.7 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M12.5 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M8 16 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <div id="top-sentinel" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" aria-hidden="true"><use href="#i-stache"/></svg>
+        <span class="brand-text"><span class="brand-name">Don Bigote</span> <span class="brand-sub">Barbers</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span><span class="burger" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#prices">Prices</a></li>
+          <li><a href="#about">The shop</a></li>
+          <li><a href="#find-us">Find us</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn-red" href="#book">Book a chair</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="status" data-status hidden></p>
+          <h1 id="hero-title">Sharp cuts, hot towels and a <em>proper</em> shave.</h1>
+          <p class="lede">Don Bigote is a neighbourhood barbería for classic cuts, skin fades, beard work and straight-razor shaves. Book a chair online, or walk in and we’ll look after you.</p>
+          <div class="hero-actions">
+            <a class="btn btn-red btn-lg" href="#book">Book a chair</a>
+            <a class="btn btn-ghost btn-lg" href="#prices">See prices</a>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <svg class="shopfront" viewBox="0 0 720 800" overflow="visible" role="img" aria-label="Illustration of the Don Bigote shopfront at night: a striped awning, a lit window with a barber chair inside, and a barber pole by the door.">
+            <defs>
+              <linearGradient id="g-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cdd3ea"/><stop offset="1" stop-color="#b2bbdd"/></linearGradient>
+              <linearGradient id="g-glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe6ad"/><stop offset="1" stop-color="#f6a95c"/></linearGradient>
+              <linearGradient id="g-glow-soft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffdc98"/><stop offset="1" stop-color="#f2a35e"/></linearGradient>
+              <linearGradient id="g-spill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc56b" stop-opacity=".42"/><stop offset="1" stop-color="#ffc56b" stop-opacity="0"/></linearGradient>
+              <linearGradient id="g-cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0c4" stop-opacity=".5"/><stop offset="1" stop-color="#fff0c4" stop-opacity=".06"/></linearGradient>
+              <linearGradient id="g-cyl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b1640" stop-opacity=".45"/><stop offset=".28" stop-color="#fff" stop-opacity=".38"/><stop offset=".42" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#0b1640" stop-opacity=".5"/></linearGradient>
+              <linearGradient id="g-chrome" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6f7aa0"/><stop offset=".35" stop-color="#f1f4fb"/><stop offset=".6" stop-color="#aab3cf"/><stop offset="1" stop-color="#56608a"/></linearGradient>
+              <linearGradient id="g-awn-shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1640" stop-opacity=".38"/><stop offset="1" stop-color="#0b1640" stop-opacity="0"/></linearGradient>
+              <radialGradient id="g-moon" cx=".4" cy=".4" r=".7"><stop offset="0" stop-color="#fffbe9"/><stop offset="1" stop-color="#e9e4c8"/></radialGradient>
+
+              <pattern id="p-awn" width="58" height="10" patternUnits="userSpaceOnUse" x="164"><rect width="29" height="10" fill="#d42a2f"/><rect x="29" width="29" height="10" fill="#f6f3ea"/></pattern>
+              <pattern id="p-tile" width="25" height="25" patternUnits="userSpaceOnUse" x="150" y="690">
+                <rect width="25" height="25" fill="#e6eaf6"/>
+                <path d="M0 0h6a6 6 0 0 1-6 6zM25 0v6a6 6 0 0 1-6-6zM0 25v-6a6 6 0 0 1 6 6zM25 25h-6a6 6 0 0 1 6-6zM12.5 5.5l7 7-7 7-7-7z" fill="#2448c4"/>
+                <circle cx="12.5" cy="12.5" r="2.2" fill="#e6eaf6"/>
+                <path d="M0 .4H25M.4 0V25" stroke="#aeb8d8" stroke-width=".8"/>
+              </pattern>
+              <pattern id="p-floor" width="16" height="12" patternUnits="userSpaceOnUse" x="198" y="640"><rect width="16" height="12" fill="#f8dcae"/><rect width="8" height="6" fill="#6b3a24"/><rect x="8" y="6" width="8" height="6" fill="#6b3a24"/></pattern>
+              <pattern id="p-town" width="480" height="560" patternUnits="userSpaceOnUse" x="0" y="190">
+                <path d="M0 560V150H18V124H30V150H70V96H112V80H120V96H150V170L175 150L200 170V58H206V40L214 20L222 40V58H228V170H262V120H330V104L352 86L374 104V140H420V110H430V96H440V110H480V560Z" fill="#0d1d5c"/>
+              </pattern>
+
+              <clipPath id="c-glass"><rect x="198" y="452" width="260" height="212"/></clipPath>
+              <clipPath id="c-pole"><rect x="497" y="468" width="24" height="138" rx="2"/></clipPath>
+              <clipPath id="c-door"><rect x="572" y="490" width="80" height="120" rx="3"/></clipPath>
+            </defs>
+
+            <!-- Sky: moon and stars (the gradient is the section background) -->
+            <g class="sky">
+              <circle cx="76" cy="92" r="64" fill="#fffbe9" opacity=".04"/>
+              <circle cx="76" cy="92" r="44" fill="#fffbe9" opacity=".07"/>
+              <circle cx="76" cy="92" r="28" fill="url(#g-moon)"/>
+              <circle cx="68" cy="86" r="5" fill="#dcd6b4" opacity=".6"/><circle cx="84" cy="100" r="3.5" fill="#dcd6b4" opacity=".55"/>
+              <g fill="#fff">
+                <circle cx="210" cy="38" r="1.6" opacity=".8"/><circle cx="420" cy="58" r="1.2" opacity=".6"/><circle cx="612" cy="28" r="1.8" opacity=".85"/>
+                <circle cx="676" cy="70" r="1.2" opacity=".6"/><circle cx="520" cy="18" r="1.3" opacity=".7"/><circle cx="318" cy="22" r="1" opacity=".55"/>
+                <path d="M160 78l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" opacity=".9"/><path d="M560 74l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5z" opacity=".8"/>
+              </g>
+            </g>
+
+            <!-- Distant rooftops, extending past the frame -->
+            <rect x="-2880" y="190" width="6720" height="560" fill="url(#p-town)"/>
+
+            <!-- Building -->
+            <path d="M700 118 718 128V740H700Z" fill="#7f8cc0"/>
+            <rect x="150" y="118" width="550" height="622" fill="url(#g-wall)"/>
+            <rect x="136" y="98" width="580" height="9" fill="#eef1fa"/>
+            <rect x="140" y="107" width="572" height="15" fill="#dce1f2"/>
+            <rect x="146" y="122" width="560" height="7" fill="#97a2cc"/>
+            <path d="M716 98 726 106V122L712 122V107Z" fill="#8a96c6"/>
+
+            <!-- Upper floor: balcony window -->
+            <g>
+              <rect x="265" y="148" width="26" height="96" fill="#1e3c9e"/><rect x="365" y="148" width="26" height="96" fill="#1e3c9e"/>
+              <path d="M268 158h20M268 168h20M268 178h20M268 188h20M268 198h20M268 208h20M268 218h20M268 228h20M368 158h20M368 168h20M368 178h20M368 188h20M368 198h20M368 208h20M368 218h20M368 228h20" stroke="#3a5bc0" stroke-width="3"/>
+              <rect x="289" y="146" width="78" height="100" fill="#eef1fa"/>
+              <rect x="294" y="151" width="68" height="90" fill="url(#g-glow-soft)"/>
+              <path d="M294 151h22c-4 22-2 54 6 90h-28Z" fill="#fff1d2" opacity=".75"/>
+              <path d="M328 151v90M294 196h68" stroke="#eef1fa" stroke-width="4"/>
+              <rect x="255" y="238" width="146" height="9" fill="#e7ebf7"/><rect x="259" y="247" width="138" height="5" fill="#8f9bc8"/>
+              <g fill="#c4643a"><path d="M268 222h18l-2 16h-14z"/><path d="M318 222h20l-2 16h-16z"/><path d="M370 222h18l-2 16h-14z"/></g>
+              <g fill="#2f7a4f"><circle cx="272" cy="218" r="6"/><circle cx="282" cy="216" r="6"/><circle cx="322" cy="217" r="6"/><circle cx="334" cy="215" r="7"/><circle cx="374" cy="218" r="6"/><circle cx="384" cy="216" r="6"/></g>
+              <g fill="#e3343b"><circle cx="275" cy="210" r="4.5"/><circle cx="283" cy="208" r="4"/><circle cx="325" cy="208" r="4.5"/><circle cx="335" cy="205" r="5"/><circle cx="377" cy="210" r="4.5"/><circle cx="386" cy="208" r="4"/></g>
+              <g fill="#ff7a6e"><circle cx="274" cy="208" r="1.8"/><circle cx="334" cy="203" r="2"/><circle cx="378" cy="208" r="1.8"/></g>
+              <path d="M259 206H397M259 236H397" stroke="#0b1640" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M268 206v30M277 206v30M286 206v30M295 206v30M304 206v30M313 206v30M322 206v30M331 206v30M340 206v30M349 206v30M358 206v30M367 206v30M376 206v30M385 206v30M394 206v30" stroke="#0b1640" stroke-width="2"/>
+              <path d="M300 236c4-8 10-8 14 0M336 236c4-8 10-8 14 0" fill="none" stroke="#0b1640" stroke-width="2"/>
+            </g>
+
+            <!-- Upper floor: shuttered window -->
+            <g>
+              <rect x="572" y="146" width="78" height="100" fill="#eef1fa"/>
+              <rect x="577" y="151" width="34" height="90" fill="#1e3c9e"/><rect x="611" y="151" width="34" height="90" fill="#1a3591"/>
+              <path d="M580 160h28M580 170h28M580 180h28M580 190h28M580 200h28M580 210h28M580 220h28M580 230h28M614 160h28M614 170h28M614 180h28M614 190h28M614 200h28M614 210h28M614 220h28M614 230h28" stroke="#3a5bc0" stroke-width="3"/>
+              <rect x="564" y="244" width="94" height="8" fill="#e7ebf7"/>
+            </g>
+
+            <!-- Fascia sign -->
+            <rect x="168" y="272" width="514" height="76" fill="#0b1640"/>
+            <rect x="172" y="276" width="506" height="68" fill="#12267a"/>
+            <rect x="180" y="283" width="490" height="54" fill="none" stroke="#f3efe2" stroke-width="2"/>
+            <g class="svg-serif" font-size="44" font-weight="800" text-anchor="middle">
+              <text x="428" y="327" fill="#d42a2f">Don Bigote</text>
+              <text x="425" y="324" fill="#fff">Don Bigote</text>
+            </g>
+            <use href="#i-stache" x="196" y="300" width="50" height="16" fill="#fff"/>
+            <use href="#i-stache" x="604" y="300" width="50" height="16" fill="#fff"/>
+
+            <!-- Gooseneck lamps lighting the sign -->
+            <path d="M268 276 290 276 344 348 214 348Z" fill="url(#g-cone)"/>
+            <path d="M560 276 582 276 636 348 506 348Z" fill="url(#g-cone)"/>
+            <g fill="none" stroke="#0b1640" stroke-width="4" stroke-linecap="round"><path d="M262 256c0-14 6-20 17-20s9 10 0 26"/><path d="M554 256c0-14 6-20 17-20s9 10 0 26"/></g>
+            <g fill="#0b1640"><rect x="257" y="252" width="10" height="8" rx="2"/><rect x="549" y="252" width="10" height="8" rx="2"/><path d="M267 262h24l4 12h-32z"/><path d="M559 262h24l4 12h-32z"/></g>
+            <ellipse cx="279" cy="275" rx="11" ry="3" fill="#fff7d8"/><ellipse cx="571" cy="275" rx="11" ry="3" fill="#fff7d8"/>
+
+            <!-- Shop window -->
+            <rect x="186" y="440" width="284" height="236" fill="#12267a"/>
+            <g clip-path="url(#c-glass)">
+              <rect x="198" y="452" width="260" height="212" fill="url(#g-glow)"/>
+              <rect x="198" y="604" width="260" height="36" fill="#eea062"/>
+              <rect x="198" y="602" width="260" height="4" fill="#c97a43"/>
+              <rect x="198" y="640" width="260" height="24" fill="url(#p-floor)"/>
+              <rect x="198" y="640" width="260" height="24" fill="#f2a35e" opacity=".35"/>
+              <path d="M262 600V520a66 66 0 0 1 132 0v80Z" fill="#b4743c"/>
+              <path d="M268 600V521a60 60 0 0 1 120 0v79Z" fill="#fff2d4"/>
+              <path d="M300 600 352 470h14l-52 130Z" fill="#fff" opacity=".45"/>
+              <!-- pendant lamp -->
+              <path d="M226 452v26" stroke="#5b2e1c" stroke-width="2"/>
+              <path d="M214 490a12 12 0 0 1 24 0Z" fill="#5b2e1c"/>
+              <circle cx="226" cy="494" r="6" fill="#fffbe9"/>
+              <circle cx="226" cy="494" r="16" fill="#fffbe9" opacity=".25"/>
+              <!-- shelf with bottles -->
+              <rect x="404" y="588" width="48" height="4" fill="#8a4b2a"/>
+              <rect x="410" y="566" width="8" height="22" rx="2" fill="#7a2f2a"/><rect x="421" y="572" width="7" height="16" rx="2" fill="#2d4f99"/>
+              <rect x="431" y="562" width="8" height="26" rx="2" fill="#5b2e1c"/><rect x="442" y="574" width="7" height="14" rx="2" fill="#c4643a"/>
+              <!-- barber chair -->
+              <ellipse cx="328" cy="652" rx="38" ry="6" fill="#5b2e1c" opacity=".35"/>
+              <ellipse cx="328" cy="650" rx="32" ry="5" fill="#8b6550"/>
+              <rect x="322" y="622" width="12" height="28" fill="#9b7460"/>
+              <rect x="304" y="636" width="48" height="6" rx="2" fill="#c09676"/>
+              <rect x="316" y="548" width="24" height="12" rx="4" fill="#4a1420"/>
+              <rect x="326" y="558" width="4" height="8" fill="#9b7460"/>
+              <rect x="304" y="564" width="48" height="50" rx="10" fill="#5b1822"/>
+              <path d="M318 572v34M328 572v34M338 572v34" stroke="#7a2632" stroke-width="2"/>
+              <rect x="294" y="604" width="68" height="20" rx="6" fill="#5b1822"/>
+              <rect x="284" y="594" width="22" height="8" rx="3" fill="#d1a47c"/><rect x="350" y="594" width="22" height="8" rx="3" fill="#d1a47c"/>
+              <rect x="289" y="602" width="6" height="14" fill="#4a1420"/><rect x="361" y="602" width="6" height="14" fill="#4a1420"/>
+              <!-- window lettering -->
+              <path id="arc" d="M222 526Q328 470 434 526" fill="none"/>
+              <text class="svg-serif" font-size="36" font-style="italic" font-weight="800" fill="#fff" stroke="#b81d24" stroke-width="5" paint-order="stroke" stroke-linejoin="round" text-anchor="middle"><textPath href="#arc" startOffset="50%">Barbería</textPath></text>
+              <text class="svg-sans" x="328" y="538" font-size="11.5" font-weight="700" fill="#8a1d1d" text-anchor="middle" letter-spacing="1.2">CORTES · AFEITADOS · BARBAS</text>
+              <!-- glass reflections -->
+              <path d="M236 452h26l-64 108v-44Z" fill="#fff" opacity=".14"/>
+              <path d="M424 452h12l-80 212h-12Z" fill="#fff" opacity=".1"/>
+            </g>
+            <rect x="178" y="676" width="300" height="10" fill="#eef1fa"/>
+            <rect x="182" y="686" width="292" height="4" fill="#7f8bb8"/>
+
+            <!-- Tiled base -->
+            <rect x="150" y="690" width="398" height="50" fill="url(#p-tile)"/>
+            <rect x="676" y="690" width="24" height="50" fill="url(#p-tile)"/>
+            <rect x="150" y="690" width="550" height="3" fill="#1b3591"/>
+
+            <!-- Barber pole -->
+            <g class="pole">
+              <rect x="503" y="474" width="12" height="4" fill="#0b1640"/><rect x="503" y="598" width="12" height="4" fill="#0b1640"/>
+              <rect x="497" y="468" width="24" height="138" fill="#f7f6f2"/>
+              <g clip-path="url(#c-pole)">
+                <g class="pole-stripes">
+                  <path fill="#d42a2f" d="M497 432l24-14v9l-24 14zM497 468l24-14v9l-24 14zM497 504l24-14v9l-24 14zM497 540l24-14v9l-24 14zM497 576l24-14v9l-24 14zM497 612l24-14v9l-24 14zM497 648l24-14v9l-24 14z"/>
+                  <path fill="#2448c4" d="M497 450l24-14v9l-24 14zM497 486l24-14v9l-24 14zM497 522l24-14v9l-24 14zM497 558l24-14v9l-24 14zM497 594l24-14v9l-24 14zM497 630l24-14v9l-24 14zM497 666l24-14v9l-24 14z"/>
+                </g>
+              </g>
+              <rect x="497" y="468" width="24" height="138" fill="url(#g-cyl)"/>
+              <path d="M495 460a14 12 0 0 1 28 0Z" fill="url(#g-chrome)"/>
+              <circle cx="509" cy="444" r="5.5" fill="url(#g-chrome)"/>
+              <rect x="507" y="448" width="4" height="4" fill="#8f99ba"/>
+              <rect x="493" y="458" width="32" height="10" rx="3" fill="url(#g-chrome)"/>
+              <rect x="493" y="606" width="32" height="10" rx="3" fill="url(#g-chrome)"/>
+              <path d="M497 616h24l-12 14Z" fill="url(#g-chrome)"/>
+            </g>
+
+            <!-- Door -->
+            <rect x="548" y="430" width="128" height="310" fill="#12267a"/>
+            <rect x="558" y="440" width="108" height="30" fill="url(#g-glow-soft)"/>
+            <use href="#i-stache" x="586" y="447" width="52" height="16" fill="#12267a"/>
+            <rect x="560" y="478" width="104" height="258" fill="#1d3a9a"/>
+            <rect x="572" y="490" width="80" height="120" rx="3" fill="url(#g-glow)"/>
+            <g clip-path="url(#c-door)">
+              <rect x="572" y="580" width="80" height="30" fill="#eea062"/>
+              <path d="M596 490h18l-42 74v-32Z" fill="#fff" opacity=".18"/>
+            </g>
+            <path d="M612 494 594 508M612 494 630 508" stroke="#5b2e1c" stroke-width="1.2"/>
+            <circle cx="612" cy="494" r="2" fill="#5b2e1c"/>
+            <rect x="586" y="506" width="52" height="22" rx="2" fill="#fff"/>
+            <text id="door-sign" class="svg-serif" x="612" y="522" font-size="13" font-style="italic" font-weight="800" fill="#d42a2f" text-anchor="middle">Abierto</text>
+            <rect x="574" y="624" width="76" height="46" rx="2" fill="#16307f"/><path d="M574 670v-46h76" fill="none" stroke="#0e2266" stroke-width="3"/><path d="M574 670h76v-46" fill="none" stroke="#3554b4" stroke-width="2"/>
+            <rect x="574" y="680" width="76" height="46" rx="2" fill="#16307f"/><path d="M574 726v-46h76" fill="none" stroke="#0e2266" stroke-width="3"/><path d="M574 726h76v-46" fill="none" stroke="#3554b4" stroke-width="2"/>
+            <rect x="565" y="598" width="8" height="34" rx="3" fill="url(#g-chrome)"/>
+            <rect x="542" y="736" width="140" height="10" fill="#c3cae3"/><rect x="542" y="736" width="140" height="2" fill="#e6eaf6"/>
+
+            <!-- Shadow under the awning -->
+            <rect x="164" y="414" width="522" height="34" fill="#0b1640" opacity=".3"/>
+
+            <!-- Awning -->
+            <path d="M170 348H680L686 402H164Z" fill="url(#p-awn)"/>
+            <path d="M170 348H680L686 402H164Z" fill="url(#g-awn-shade)"/>
+            <path d="M164 402H686V414a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0a14.5 14.5 0 0 1-29 0Z" fill="url(#p-awn)"/>
+            <rect x="164" y="401" width="522" height="3" fill="#0b1640" opacity=".28"/>
+            <rect x="166" y="346" width="518" height="4" fill="#0b1640"/>
+
+            <!-- Hanging blade sign -->
+            <g fill="none" stroke="#0b1640" stroke-linecap="round">
+              <path d="M150 386H50" stroke-width="5"/>
+              <path d="M150 424C122 424 106 408 98 388" stroke-width="3.5"/>
+              <path d="M50 386c-8 0-10-10-3-12s9 6 4 8" stroke-width="3"/>
+            </g>
+            <g class="blade">
+              <path d="M70 388 74 416M130 388 126 416" stroke="#0b1640" stroke-width="2.5"/>
+              <circle cx="100" cy="448" r="46" fill="#0b1640"/>
+              <circle cx="100" cy="446" r="44" fill="#12267a"/>
+              <circle cx="100" cy="446" r="37" fill="#d42a2f"/>
+              <circle cx="100" cy="446" r="33" fill="none" stroke="#fff" stroke-width="1.5" opacity=".8"/>
+              <use href="#i-stache" x="70" y="436" width="60" height="19" fill="#fff"/>
+              <path d="M72 426a34 34 0 0 1 40-18" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".25"/>
+            </g>
+
+            <!-- Lemon tree -->
+            <g>
+              <ellipse cx="694" cy="746" rx="36" ry="5" fill="#08113a" opacity=".5"/>
+              <path d="M694 700V622M694 660l-14-16M694 646l12-14" stroke="#5e4029" stroke-width="4" stroke-linecap="round"/>
+              <g fill="#1f5a39"><circle cx="672" cy="606" r="22"/><circle cx="716" cy="610" r="20"/></g>
+              <g fill="#2c7349"><circle cx="694" cy="588" r="28"/><circle cx="676" cy="624" r="16"/><circle cx="712" cy="628" r="15"/></g>
+              <g fill="#3e8d5a"><circle cx="686" cy="578" r="14"/><circle cx="668" cy="600" r="10"/></g>
+              <g fill="#ffd23f"><ellipse cx="680" cy="598" rx="5" ry="6"/><ellipse cx="706" cy="584" rx="5" ry="6"/><ellipse cx="714" cy="616" rx="5" ry="6"/><ellipse cx="690" cy="620" rx="4.5" ry="5.5"/><ellipse cx="664" cy="618" rx="4.5" ry="5.5"/></g>
+              <path d="M668 694h52v10h-52z" fill="#d9774a"/>
+              <path d="M672 704h44l-6 40h-32z" fill="#c4643a"/>
+              <path d="M700 704h16l-6 40h-12z" fill="#a8502c"/>
+            </g>
+
+            <!-- Pavement -->
+            <rect x="-2880" y="740" width="6720" height="60" fill="#16225e"/>
+            <path d="M190 740H466L512 790H150Z" fill="url(#g-spill)"/>
+            <path d="M562 740H662L696 790H540Z" fill="url(#g-spill)"/>
+            <rect x="-2880" y="786" width="6720" height="14" fill="#22317a"/>
+            <rect x="-2880" y="786" width="6720" height="2" fill="#3a4c9e"/>
+
+            <!-- Chalkboard A-frame -->
+            <g>
+              <ellipse cx="84" cy="768" rx="48" ry="5" fill="#08113a" opacity=".55"/>
+              <path d="M50 740 42 770M118 740 126 770" stroke="#5e4029" stroke-width="5" stroke-linecap="round"/>
+              <rect x="40" y="650" width="88" height="96" rx="4" fill="#8c5a3a"/>
+              <rect x="40" y="650" width="88" height="4" rx="2" fill="#b37a52"/>
+              <rect x="47" y="657" width="74" height="82" rx="2" fill="#152033"/>
+              <g class="svg-serif" fill="#f4f1e8" font-style="italic" font-weight="700" text-anchor="middle">
+                <text x="84" y="681" font-size="15">Walk-ins</text>
+                <text x="84" y="699" font-size="15">welcome</text>
+              </g>
+              <use href="#i-stache" x="62" y="708" width="44" height="14" fill="#f4f1e8"/>
+              <path d="M60 729h48" stroke="#f4f1e8" stroke-width="1.5" stroke-dasharray="3 4" opacity=".7"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <div class="pole-band" aria-hidden="true"></div>
+
+    <!-- SAMPLE PRICES: replace with the shop's real menu -->
+    <section class="band prices" id="prices" aria-labelledby="prices-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="prices-title">Services &amp; prices</h2>
+          <p>Every haircut starts with a proper consultation and finishes with a hot-towel neck shave and styling. Times are a guide; we never rush the finish.</p>
+        </header>
+
+        <div class="menu">
+          <div class="menu-col">
+            <h3>Haircuts</h3>
+            <ul class="items">
+              <li><div class="item-head"><h4>Classic cut</h4><span class="price">£24</span></div><p>Scissors and clippers, finished with a hot-towel neck shave. <span class="time">40 min</span></p></li>
+              <li><div class="item-head"><h4>Skin fade</h4><span class="price">£27</span></div><p>Bald, skin or taper fade with a crisp line-up. <span class="time">45 min</span></p></li>
+              <li><div class="item-head"><h4>Scissor cut</h4><span class="price">£30</span></div><p>All-scissor work for longer hair and textured styles. <span class="time">50 min</span></p></li>
+              <li><div class="item-head"><h4>Clipper cut</h4><span class="price">£16</span></div><p>One or two grades all over, with tidy edges. <span class="time">20 min</span></p></li>
+              <li><div class="item-head"><h4>Young Don</h4><span class="price">£16</span></div><p>Any cut for gents aged 12 and under. <span class="time">30 min</span></p></li>
+            </ul>
+          </div>
+
+          <div class="menu-col">
+            <h3>Beard &amp; shave</h3>
+            <ul class="items">
+              <li><div class="item-head"><h4>Beard trim &amp; shape</h4><span class="price">£15</span></div><p>Shaped, lined up and finished with beard oil. <span class="time">20 min</span></p></li>
+              <li><div class="item-head"><h4>Hot-towel shave</h4><span class="price">£28</span></div><p>Hot towels, pre-shave oil, straight razor, cold towel and balm. <span class="time">40 min</span></p></li>
+              <li><div class="item-head"><h4>Moustache sculpt</h4><span class="price">£10</span></div><p>Trimmed, shaped and waxed. A house speciality. <span class="time">15 min</span></p></li>
+              <li><div class="item-head"><h4>Head shave</h4><span class="price">£25</span></div><p>Straight razor over hot towels, finished with balm. <span class="time">35 min</span></p></li>
+            </ul>
+            <h3>Extras</h3>
+            <ul class="items">
+              <li><div class="item-head"><h4>Eyebrow tidy</h4><span class="price">£5</span></div></li>
+              <li><div class="item-head"><h4>Nose &amp; ear wax</h4><span class="price">£8</span></div></li>
+            </ul>
+          </div>
+
+          <div class="menu-col">
+            <article class="feature">
+              <svg class="feature-mark" aria-hidden="true"><use href="#i-stache"/></svg>
+              <h3>El Don</h3>
+              <p>The full works: any haircut, a beard trim and shape, then a hot-towel shave to finish.</p>
+              <div class="feature-foot">
+                <span class="price">£45</span><span class="time">75 min</span>
+              </div>
+              <a class="btn btn-white" href="#book">Book El Don</a>
+            </article>
+            <h3>Combos</h3>
+            <ul class="items">
+              <li><div class="item-head"><h4>Cut &amp; beard</h4><span class="price">£36</span></div><p>Any haircut with a beard trim and shape. <span class="time">60 min</span></p></li>
+              <li><div class="item-head"><h4>Dad &amp; lad</h4><span class="price">£36</span></div><p>Two cuts back to back: one grown-up, one Young Don. <span class="time">70 min</span></p></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <figure class="plate">
+          <svg viewBox="0 0 600 380" role="img" aria-labelledby="plate-title">
+            <title id="plate-title">Diagram of a well-kept handlebar moustache: waxed tips, a clean top line, a full even body and a sharp centre parting.</title>
+            <g transform="translate(300 200) scale(2.4) translate(-100 -27)"><use href="#i-stache" x="12" y="0" width="176" height="54" fill="#fff"/></g>
+            <g class="plate-labels" fill="none" stroke="#fff" stroke-width="1.5" opacity=".9">
+              <path d="M58 70 108 138"/><path d="M504 70 404 178"/><path d="M96 330 214 248"/><path d="M490 330 304 236"/>
+            </g>
+            <g fill="#ffcf7a"><circle cx="110" cy="141" r="5"/><circle cx="401" cy="182" r="5"/><circle cx="217" cy="246" r="5"/><circle cx="300" cy="232" r="5"/></g>
+            <g class="svg-sans" fill="#fff" font-size="25" font-weight="600">
+              <text x="16" y="56">Waxed tips</text>
+              <text x="584" y="56" text-anchor="end">A clean top line</text>
+              <text x="16" y="358">A full, even body</text>
+              <text x="584" y="358" text-anchor="end">Sharp centre parting</text>
+            </g>
+          </svg>
+          <figcaption><span class="word">bigote</span> <span class="say">(bee-GO-teh)</span>, noun. Spanish for moustache. <span class="word">Don</span>, a title of respect.</figcaption>
+        </figure>
+
+        <div class="about-copy">
+          <h2 id="about-title">Why the moustache?</h2>
+          <p>Every neighbourhood used to have one: the gentleman with the immaculate moustache who never looked rushed and never looked scruffy. Don Bigote is our tribute to him.</p>
+          <p>We take the old rituals seriously (hot towels, straight razors, a proper consultation) and pair them with modern cutting, good music and no rushing you out of the door.</p>
+          <ul class="promises">
+            <li><h3>Time for the details</h3><p>Every booking leaves room for a real chat before we start and a finish done properly.</p></li>
+            <li><h3>Clean as a whistle</h3><p>Tools are cleaned and sterilised between clients, with a fresh blade for every shave.</p></li>
+            <li><h3>Straight talk</h3><p>If a style won’t suit your hair, we’ll tell you, and suggest one that will.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band chair" id="chair" aria-labelledby="chair-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="chair-title">In the chair</h2>
+          <p>What every appointment looks like, from the first word to the last spray of tonic.</p>
+        </header>
+        <ol class="steps">
+          <li>
+            <svg class="step-icon" viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M14 13h36a7 7 0 0 1 7 7v19a7 7 0 0 1-7 7H31l-11 9v-9h-6a7 7 0 0 1-7-7V20a7 7 0 0 1 7-7Z" fill="#fff" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
+              <use href="#i-stache" x="17" y="24" width="30" height="10" class="accent"/>
+            </svg>
+            <h3>Talk it through</h3>
+            <p>Tell us what you’re after, show us a photo, or ask what we’d suggest for your hair.</p>
+          </li>
+          <li>
+            <svg class="step-icon" viewBox="0 0 64 64" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+                <path d="M24 42 46 8"/><path d="M40 42 18 8"/>
+                <circle cx="19" cy="49" r="7.5" fill="#fff"/><circle cx="45" cy="49" r="7.5" fill="#fff"/>
+              </g>
+              <circle cx="32" cy="27" r="3" class="accent"/>
+            </svg>
+            <h3>The cut</h3>
+            <p>Clippers, scissors or both, at whatever pace the job needs. No conveyor belt.</p>
+          </li>
+          <li>
+            <svg class="step-icon" viewBox="0 0 64 64" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+                <path d="M22 19c-3-4 3-6 0-11M32 17c-3-4 3-6 0-11M42 19c-3-4 3-6 0-11"/>
+              </g>
+              <circle cx="32" cy="41" r="15" fill="#fff" stroke="currentColor" stroke-width="2.6"/>
+              <path d="M32 41a3.5 3.5 0 0 1 3.5-3.5 7 7 0 0 1 0 14A10.5 10.5 0 0 1 25 41" fill="none" class="accent-stroke" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+            <h3>Hot towel</h3>
+            <p>A steaming towel, then a straight-razor finish on the neckline and edges.</p>
+          </li>
+          <li>
+            <svg class="step-icon" viewBox="0 0 64 64" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M8 38h26v14a3 3 0 0 1-3 3H11a3 3 0 0 1-3-3Z" fill="#fff"/>
+                <rect x="6" y="32" width="30" height="7" rx="2" fill="#fff"/>
+                <path d="M33 21 56 9l3 6-23 12Z" fill="#fff"/>
+                <path d="M38 25l-3-6M42 23l-3-6M46 21l-3-6M50 19l-3-6"/>
+              </g>
+              <rect x="8" y="43" width="26" height="6" class="accent"/>
+            </svg>
+            <h3>Finish &amp; style</h3>
+            <p>Styled the way you’ll actually wear it, with a tip on keeping it that way.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band book" id="book" aria-labelledby="book-title">
+      <div class="wrap book-grid">
+        <div class="book-copy">
+          <h2 id="book-title">Your chair is waiting.</h2>
+          <p>Book online in under a minute, or give us a ring. Walk-ins are always welcome; we’ll fit you in as soon as a chair is free.</p>
+          <div class="book-actions">
+            <!-- SAMPLE LINKS: booking page and phone number -->
+            <a class="btn btn-ink btn-lg" href="https://booking.example.com/don-bigote">Book online <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-outline btn-lg" href="tel:+442079460321"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> 020&nbsp;7946&nbsp;0321</a>
+          </div>
+        </div>
+        <svg class="book-mark" viewBox="0 -6 200 72" aria-hidden="true">
+          <use href="#i-stache" x="16" y="6" width="176" height="54" fill="#a3161c"/>
+          <use href="#i-stache" x="12" y="0" width="176" height="54" fill="#fff"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- SAMPLE ADDRESS, PHONE, HOURS: replace with the real details (also in the JSON-LD above) -->
+    <section class="band find" id="find-us" aria-labelledby="find-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="find-title">Find us</h2>
+          <p>Walk in any time we’re open, or book ahead to skip the wait. Last walk-in is 30 minutes before closing.</p>
+        </header>
+        <div class="find-grid">
+          <div class="contact">
+            <h3 class="sr-only">Address and contact</h3>
+            <address>
+              <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+              <span>Don Bigote Barbers<br>18 High Street<br>Anytown AB1 2CD</span>
+            </address>
+            <p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=18%20High%20Street%2C%20Anytown%20AB1%202CD">Get directions <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+            <ul class="contact-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+442079460321">020&nbsp;7946&nbsp;0321</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-insta"/></svg><a href="https://www.instagram.com/donbigotebarbers/">@donbigotebarbers</a></li>
+            </ul>
+          </div>
+
+          <div class="hours-card">
+            <h3>Opening hours</h3>
+            <p class="status" data-status hidden></p>
+            <ul class="hours" data-hours data-tz="Europe/London">
+              <li data-day="1"><span>Monday</span><span>Closed</span></li>
+              <li data-day="2" data-open="09:00" data-close="19:00"><span>Tuesday</span><span>9am – 7pm</span></li>
+              <li data-day="3" data-open="09:00" data-close="19:00"><span>Wednesday</span><span>9am – 7pm</span></li>
+              <li data-day="4" data-open="09:00" data-close="20:00"><span>Thursday</span><span>9am – 8pm</span></li>
+              <li data-day="5" data-open="09:00" data-close="19:00"><span>Friday</span><span>9am – 7pm</span></li>
+              <li data-day="6" data-open="08:30" data-close="17:00"><span>Saturday</span><span>8:30am – 5pm</span></li>
+              <li data-day="0" data-open="10:00" data-close="15:00"><span>Sunday</span><span>10am – 3pm</span></li>
+            </ul>
+          </div>
+
+          <div class="plaque">
+            <svg viewBox="0 0 400 260" role="img" aria-label="A blue and white tiled street plaque reading Barbería de Don Bigote.">
+              <rect x="12" y="14" width="388" height="246" rx="14" fill="#0e1a4a" opacity=".14"/>
+              <rect x="4" y="4" width="388" height="246" rx="14" fill="#fbfaf6"/>
+              <path d="M100 18V236M196 18V236M292 18V236M18 127H378" stroke="#dfe3ee" stroke-width="1.5"/>
+              <rect x="4" y="4" width="388" height="246" rx="14" fill="none" stroke="#1b3591" stroke-width="8"/>
+              <rect x="17" y="17" width="362" height="220" rx="7" fill="none" stroke="#2448c4" stroke-width="2"/>
+              <g fill="#2448c4"><path d="M24 24h18a18 18 0 0 1-18 18z"/><path d="M372 24v18a18 18 0 0 1-18-18z"/><path d="M24 230v-18a18 18 0 0 1 18 18z"/><path d="M372 230h-18a18 18 0 0 1 18-18z"/></g>
+              <use href="#i-stache" x="138" y="34" width="120" height="37" fill="#1b3591"/>
+              <text class="svg-serif" x="198" y="112" font-size="24" font-style="italic" font-weight="700" fill="#d42a2f" text-anchor="middle">Barbería de</text>
+              <text class="svg-serif" x="198" y="168" font-size="52" font-weight="800" fill="#1b3591" text-anchor="middle">Don Bigote</text>
+              <path d="M150 188h96" stroke="#d42a2f" stroke-width="3" stroke-linecap="round"/>
+              <text class="svg-sans" x="198" y="214" font-size="13" font-weight="700" fill="#46527c" text-anchor="middle" letter-spacing="1.5">CORTES · AFEITADOS · BARBAS</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <header class="section-head">
+          <h2 id="faq-title">Good questions</h2>
+          <p>Anything else? Ring the shop on <a class="link" href="tel:+442079460321">020&nbsp;7946&nbsp;0321</a> and we’ll help.</p>
+        </header>
+        <div class="faq-list">
+          <details>
+            <summary>Do I need to book?</summary>
+            <p>No. Walk-ins are always welcome. Booking guarantees your time and your barber, which is worth doing on Saturdays.</p>
+          </details>
+          <details>
+            <summary>How long does a haircut take?</summary>
+            <p>Most cuts take 30 to 45 minutes. Each service on the price list shows its usual time, and we never rush the finish.</p>
+          </details>
+          <details>
+            <summary>Do you cut kids’ hair?</summary>
+            <p>Yes. The Young Don is for gents aged 12 and under, and the Dad &amp; lad combo books two cuts back to back.</p>
+          </details>
+          <details>
+            <summary>What if I need to cancel or move my booking?</summary>
+            <p>Change it online or call us at least 24 hours before, so someone else can take the chair.</p>
+          </details>
+          <details>
+            <summary>How can I pay?</summary>
+            <p>Card, contactless and cash are all fine.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="pole-band" aria-hidden="true"></div>
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <svg class="brand-mark" aria-hidden="true"><use href="#i-stache"/></svg>
+          <span class="brand-text"><span class="brand-name">Don Bigote</span> <span class="brand-sub">Barbers</span></span>
+        </a>
+        <p>Cuts, fades, beards and hot-towel shaves.</p>
+      </div>
+      <div>
+        <h2>Visit</h2>
+        <p>18 High Street<br>Anytown AB1 2CD</p>
+      </div>
+      <div>
+        <h2>Hours</h2>
+        <p>Tue–Fri 9am–7pm, Thu till 8pm<br>Sat 8:30am–5pm · Sun 10am–3pm<br>Closed Mondays</p>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <p><a href="tel:+442079460321">020&nbsp;7946&nbsp;0321</a><br><a href="https://www.instagram.com/donbigotebarbers/">Instagram</a></p>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p>© <span data-year>2026</span> Don Bigote Barbers</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <div class="mobile-cta" aria-hidden="true">
+    <a class="btn btn-red" href="#book" tabindex="-1">Book a chair</a>
+    <a class="btn btn-icon" href="tel:+442079460321" tabindex="-1" aria-label="Call the shop"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a>
+  </div>
+</body>
+</html>
