@@ -1,11 +1,11 @@
 {
   "name": "Don Bigote",
   "short_name": "Don Bigote",
-  "description": "Male grooming in Fulham, Putney and East London.",
+  "description": "Barbers in Fulham, Putney and East London.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#0a0a0a",
-  "theme_color": "#0a0a0a",
+  "background_color": "#dcd9d4",
+  "theme_color": "#dcd9d4",
   "icons": [
     { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
     { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" },
